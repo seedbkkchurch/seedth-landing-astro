@@ -1,7 +1,7 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
 
-import Hero from '~/components/widgets/Hero.astro';
+import HeroBg from '~/components/widgets/HeroBg.astro';
 import Note from '~/components/widgets/Note.astro';
 import Features from '~/components/widgets/Features.astro';
 import Features2 from '~/components/widgets/Features2.astro';
@@ -19,35 +19,37 @@ const metadata = {
 ---
 
 <Layout metadata={metadata}>
-  <!-- Hero Widget ******************* -->
+  <!-- Hero Background Widget ******************* -->
 
-  <Hero
+  <HeroBg
+    tagline="Welcome to AstroWind"
     actions={[
       {
         variant: 'primary',
-        text: 'Get template',
+        text: 'Get Started',
+        href: '#features',
+        icon: 'tabler:arrow-right',
+      },
+      {
+        variant: 'secondary',
+        text: 'Learn More',
         href: 'https://github.com/arthelokyo/astrowind',
         target: '_blank',
-        icon: 'tabler:download',
       },
-      { text: 'Learn more', href: '#features' },
     ]}
-    image={{ src: '~/assets/images/hero-image.png', alt: 'AstroWind Hero Image' }}
+    image={{ src: '~/assets/images/hero-image.png', alt: 'Hero background' }}
   >
     <Fragment slot="title">
-      Free template for <span class="hidden xl:inline">creating websites with</span>
-      <span class="text-accent dark:text-white"> Astro v6</span> + Tailwind CSS
+      Build stunning websites<br />
+      <span class="text-blue-400">faster than ever</span>
     </Fragment>
 
     <Fragment slot="subtitle">
-      <span class="hidden sm:inline">
-        <span class="font-semibold">AstroWind</span> is a free, customizable and production-ready template for Astro v6 +
-        Tailwind CSS v4.</span
-      >
-      <span class="block mb-1 sm:hidden font-bold text-blue-600">AstroWind: Production-ready.</span>
-      Suitable for Startups, Small Business, SaaS websites, Professional Portfolios, Marketing websites, Landing Pages & Blogs.
+      A free, production-ready template powered by <strong class="text-white">Astro v6</strong> and
+      <strong class="text-white">Tailwind CSS v4</strong>. Perfect for startups, portfolios, and SaaS
+      landing pages.
     </Fragment>
-  </Hero>
+  </HeroBg>
 
   <!-- Note Widget ******************* -->
 
